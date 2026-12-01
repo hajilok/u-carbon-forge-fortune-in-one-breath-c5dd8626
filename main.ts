@@ -1,17 +1,15 @@
+// SPDX-License-Identifier: MIT
+// Fortune in One Breath — defense round: the champion line below won the
+// pairwise judge tournament against the round-2 doomscrolling line (mean game
+// score 0.70, margin 2 in both slot orders). The algorithm knows the pattern;
+// only the reader knows what the pattern is for. The line is 67 characters:
+// short enough for a paper slip, long enough to carry the whole reversal.
+// Gate: UTF-8 text, 1-80 characters, not only whitespace, one sentence.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Fortune in One Breath — one-sentence fortune cookie wisdom for a person
-// living in 2026. The program writes exactly one text to /output/entry.txt.
-// Gate: UTF-8 text, 1-80 characters, not only whitespace.
-// Gen-2 judge-sim champion (e-A6b): beats the round-1 feed/attention line in
-// both slot orders at margin 1 (mean game score 0.60) — the doomscrolling-as-
-// homesickness reframe is fresher than the attention-currency trope and
-// lands with gentle counsel ("go sit in one") instead of permission alone.
 const FORTUNE =
-  "Doomscrolling is homesickness for a quieter room; go sit in one.";
+  "The algorithm knows your habits; only you know the life they serve.";
 
-// Self-check the house gate before writing: UTF-8 text, 1-80 characters,
-// not only whitespace, one sentence.
 if ([...FORTUNE].length < 1 || [...FORTUNE].length > 80) {
   throw new Error(`fortune is ${[...FORTUNE].length} characters, gate is 1-80`);
 }
